@@ -14,7 +14,7 @@ moteur = create_engine(
         password=os.getenv("MYSQL_ANALYSTE_MOT_DE_PASSE"),
         host="localhost",
         port=3306,
-        database="ma_base",                                    # ✏️ le nom de ta base
+        database="entrepots_analyse",                                    # ✏️ le nom de ta base
     ),
     pool_pre_ping=True,
 )

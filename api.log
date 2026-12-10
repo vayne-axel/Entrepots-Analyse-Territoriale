@@ -1,0 +1,23 @@
+INFO:     Started server process [3724]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:65323 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65324 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65089 - "GET / HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:65089 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57409 - "GET /regions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55488 - "GET /regions HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51247 - "GET /regions HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51247 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51247 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53602 - "GET /kpi/entrepots-par-habitant HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63674 - "GET /regions HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:63278 - "GET /regions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60372 - "GET /regions HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:60372 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60372 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59143 - "GET /regions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49268 - "GET /regions/75 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60077 - "GET /donnees HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60078 - "GET /donnees?region_code=75 HTTP/1.1" 200 OK
