@@ -49,9 +49,9 @@ Comparer la répartition des entrepôts logistiques à celle de la population en
 * \[x] Collecte des données
 * \[x] Requêtes SQL
 * \[x] Nettoyage et dataset final
-* \[ ] Stockage en base
-* \[ ] API
-* \[ ] Analyse et tableau de bord
+* \[x] Stockage en base
+* \[x] API
+* \[x] Analyse et tableau de bord
 
 \---
 
