@@ -222,7 +222,7 @@ def controler(donnees, attendu):
 def enregistrer(donnees):
     """Écrit le résultat dans data/processed/."""
 
-    donnees.to_csv(PROCESSED + "donnees_finales.csv", index=False)
+    donnees.to_csv(PROCESSED + "donnees_finales.csv", index=False, sep=";", decimal=",")
 
     journal.info(f"Enregistrement : {len(donnees)} lignes")
 

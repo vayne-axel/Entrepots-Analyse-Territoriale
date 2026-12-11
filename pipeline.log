@@ -129,3 +129,18 @@
 04/12/2026 12:14:29 | INFO | Contrôle OK : cohérence : nombre d'entrepôts positif
 04/12/2026 12:14:29 | INFO | Enregistrement : 12 lignes
 04/12/2026 12:14:29 | INFO | Fin du pipeline
+10/12/2026 16:39:43 | INFO | Début du pipeline
+10/12/2026 16:39:43 | INFO | Chargement : 13 lignes, 21 lignes et 94 lignes
+10/12/2026 16:39:43 | INFO | Nettoyage : 0 lignes supprimées
+10/12/2026 16:39:43 | INFO | Nettoyage : 0 lignes supprimées
+10/12/2026 16:39:43 | INFO | Nettoyage : 0 lignes supprimées
+10/12/2026 16:39:43 | INFO | Agrégation : 12 régions obtenues
+10/12/2026 16:39:43 | INFO | Jointure : 12 lignes avant, 12 lignes après
+10/12/2026 16:39:43 | INFO | Contrôle OK : volume
+10/12/2026 16:39:43 | INFO | Contrôle OK : unicité
+10/12/2026 16:39:43 | INFO | Contrôle OK : aucune case vide
+10/12/2026 16:39:43 | INFO | Contrôle OK : cohérence : nombre d'entrepôts positif
+10/12/2026 16:39:43 | INFO | Enregistrement : 12 lignes
+10/12/2026 16:39:43 | INFO | Fin du pipeline
+10/12/2026 16:44:34 | ERROR | No such comm target registered: jupyter.widget.control
+10/12/2026 16:44:34 | WARNING | No such comm: 64dc1736-15c0-4651-8e43-ea318e33f493

@@ -52,7 +52,7 @@ def creer_tables():
 def charger(base):
     """Les tables parentes d'abord, puis les tables enfants."""
 
-    donnees = pd.read_csv(PROCESSED + "donnees_finales.csv")
+    donnees = pd.read_csv(PROCESSED + "donnees_finales.csv", sep=";", decimal=",")
 
     # 1. Table parent : REGION
     region = donnees[["REGION_CODE", "REGION_LIBELLE"]].drop_duplicates()
