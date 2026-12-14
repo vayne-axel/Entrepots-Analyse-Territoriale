@@ -54,7 +54,7 @@ def une_region(code: str):
 @app.get("/donnees", tags=["Données"], summary="Consulter les données logistiques et démographiques")
 def mes_donnees(
     annee: int | None = Query(None, description="Année des données"),
-    region_code: str | None = Query(None, description="Code de la région")
+    region_code: str | None = Query(None, description="Code de la région", pattern=r"^\d{2}$")
 ):
     return lire("""
         SELECT
